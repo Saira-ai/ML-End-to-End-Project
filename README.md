@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Day 2 — The End-to-End Machine Learning Cycle
 
 **Week 1 · Classical Machine Learning**
@@ -144,3 +145,8 @@ Take the **Housing dataset** (`data/housing.csv`) and complete the simple ML lif
 
 4. **Step 4 — Log & Submit**:
    Fill in your daily log, commit your changes to Git, and push your branch!
+=======
+# ML End-to-End Project
+
+This repository contains an end-to-end machine learning project.
+>>>>>>> 26d6756255d4de8ae80afad1b4ff6aa57f74dd56
